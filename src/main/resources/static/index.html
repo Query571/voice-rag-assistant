@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice RAG Customer Care Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎤 Voice Customer Care Assistant</h1>
+            <p class="subtitle">Powered by RAG & AI</p>
+        </header>
+
+        <div class="main-content">
+            <div class="status-panel">
+                <div class="status-indicator" id="status">
+                    <span class="status-dot"></span>
+                    <span id="statusText">Ready to assist</span>
+                </div>
+            </div>
+
+            <div class="chat-container" id="chatContainer">
+                <div class="welcome-message">
+                    <h3>Welcome! 👋</h3>
+                    <p>I can help you with:</p>
+                    <ul>
+                        <li>🔄 Returns & Refunds</li>
+                        <li>📦 Order Status & Tracking</li>
+                        <li>💳 Billing Questions</li>
+                        <li>❓ General FAQs</li>
+                    </ul>
+                    <p class="hint">Click the microphone to start speaking</p>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="mic-button" id="micButton">
+                    <svg class="mic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                        <line x1="12" y1="19" x2="12" y2="23"></line>
+                        <line x1="8" y1="23" x2="16" y2="23"></line>
+                    </svg>
+                    <span id="micText">Click to Speak</span>
+                </button>
+
+                <div class="text-input-container">
+                    <input type="text" id="textInput" placeholder="Or type your question here..." />
+                    <button class="send-button" id="sendButton">Send</button>
+                </div>
+            </div>
+
+            <div class="info-panel">
+                <div class="info-item">
+                    <span class="info-label">Intent:</span>
+                    <span class="info-value" id="intentValue">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Latency:</span>
+                    <span class="info-value" id="latencyValue">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Source:</span>
+                    <span class="info-value" id="sourceValue">-</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Voice RAG Assistant v1.0 | Spring Boot + OpenAI</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

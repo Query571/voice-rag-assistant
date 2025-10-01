@@ -1,0 +1,23 @@
+[
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit cards (Visa, MasterCard, American Express), PayPal, Apple Pay, and Google Pay. We also offer payment plans through Affirm.",
+    "category": "Billing Information"
+  },
+  {
+    "question": "Is my payment information secure?",
+    "answer": "Yes, we use industry-standard SSL encryption to protect your payment information. We never store your complete credit card details on our servers.",
+    "category": "Billing Information"
+  },
+  {
+    "question": "Why was I charged twice?",
+    "answer": "Sometimes a pending authorization may appear as a duplicate charge. This will typically drop off within 3-5 business days. If you still see duplicate charges after this period, please contact our billing department.",
+    "category": "Billing Information"
+  },
+  {
+    "question": "Can I get an invoice for my order?",
+    "answer": "Yes, you can download invoices from your account order history. An invoice is also emailed to you with your order confirmation.",
+    "category": "Billing Information"
+  }
+]
+

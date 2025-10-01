@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Do your products come with a warranty?",
+    "answer": "Yes, all our products come with a 1-year manufacturer warranty covering defects in materials and workmanship. Extended warranty options are available at checkout.",
+    "category": "Product Information"
+  },
+  {
+    "question": "How do I know which size to order?",
+    "answer": "Each product page includes a detailed size chart. You can also use our virtual fitting room tool by uploading your photo. If you're between sizes, we recommend ordering the larger size.",
+    "category": "Product Information"
+  },
+  {
+    "question": "Are your products eco-friendly?",
+    "answer": "We're committed to sustainability. Many of our products are made from recycled materials and organic fabrics. Look for the 'Eco-Friendly' badge on product pages.",
+    "category": "Product Information"
+  }
+]
+
